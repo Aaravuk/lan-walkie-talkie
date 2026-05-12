@@ -1,0 +1,9 @@
+{
+  "name": "lan-walkie-talkie",
+  "version": "1.0.0",
+  "description": "LAN-based Walkie-Talkie Web Application",
+  "scripts": {
+    "start": "node server/index.js",
+    "build": "cd client && npm run build"
+  }
+}
